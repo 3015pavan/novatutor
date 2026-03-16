@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Environment and secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+*.out
+*.err
+
+# OS/editor files
+.DS_Store
+Thumbs.db
